@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Sydney Implant Studio — Dental Implants & All-on-4®</title>
+<meta name="description" content="Sydney Implant Studio specialises in dental implants and All-on-4® in Bondi Junction, Sydney. See services, consultation flow, hours and directions." />
+<link rel="canonical" href="{{PAGE_URL}}" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Sydney Implant Studio — Dental Implants & All-on-4®" />
+<meta property="og:description" content="Focused implant care in Bondi Junction. View services, map, hours and book a consultation." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="{{PAGE_URL}}" />
+<meta property="og:image" content="https://sydneyimplantstudio.com.au/wp-content/uploads/2019/09/logo.png" />
+
+<style>
+/* ====== Layout: edge-to-edge stripes, horizontal cards, full-bleed map ====== */
+:root{
+  --brand:#B11E3A; --brand2:#7A1426;
+  --ink:#111216; --ink-2:#2c2f37; --wash:#faf7f8; --line:#e9e9ef;
+  --muted:#6b7080; --chip:#fff0f3;
+}
+*{box-sizing:border-box} html,body{margin:0}
+body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu;color:var(--ink);background:#fff}
+a{color:var(--brand);text-decoration:none}
+.container{max-width:1200px;margin:auto;padding:0 18px}
+
+/* Top dock */
+.top{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line)}
+.top .row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px}
+.brand{display:flex;gap:10px;align-items:center}
+.brand img{height:28px}
+.btn{display:inline-flex;gap:10px;align-items:center;padding:10px 14px;border-radius:999px;font-weight:800}
+.btn.primary{background:var(--brand);color:#fff}
+.btn.ghost{border:1px solid var(--brand);color:var(--brand);background:#fff}
+
+/* Hero: centered, stat chips */
+.hero{background:linear-gradient(120deg,var(--brand2),var(--brand));color:#fff;padding:56px 0 34px}
+.hero h1{margin:0 0 8px;font-size:clamp(28px,4.2vw,44px);line-height:1.12}
+.kicker{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:6px 10px;border-radius:999px;font-weight:800}
+.hero p{margin:8px 0 16px;opacity:.95}
+.statbar{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px}
+.stat{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:12px;padding:10px;text-align:center}
+
+/* Services: horizontal scroller */
+.services{background:var(--wash);padding:28px 0}
+.services h2{margin:0 0 8px}
+.scroller{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.card{min-width:320px;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;flex:0 0 auto}
+.card h3{margin:0 0 6px;color:var(--brand)}
+.icon{width:44px;height:44px;border-radius:12px;background:var(--chip);display:grid;place-items:center;font-size:22px;margin-bottom:8px}
+
+/* Consultation: two-column editorial */
+.consult{padding:34px 0}
+.consult .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}
+@media(max-width:980px){ .consult .grid{grid-template-columns:1fr} }
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.panel .sub{color:var(--muted);margin:0 0 12px}
+.check{margin:0;padding-left:18px}
+.check li{margin:10px 0}
+
+/* Hours strip */
+.hours{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hours .rail{display:flex;gap:10px;flex-wrap:wrap;align-items:center;padding:14px 0}
+.pill{background:#111;color:#fff;border-radius:10px;padding:8px 10px}
+.pill.alt{background:#f0f0f3;color:#111;border:1px solid var(--line)}
+
+/* Full-bleed map section */
+.mapstripe{background:#0c0f16;color:#fff;padding:0}
+.mapwrap{position:relative;padding-top:52vw;max-height:520px}
+@media(min-width:900px){ .mapwrap{padding-top:42%;} }
+.mapwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+/* Social + Citations */
+.lists{padding:34px 0;background:#fff}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:980px){ .grid2{grid-template-columns:1fr} }
+.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.box h3{margin:0 0 8px;color:var(--brand)}
+.links{margin:0;padding-left:18px}
+.links li{margin:6px 0}
+.citations{columns:2;column-gap:24px;list-style:disc;padding-left:18px;margin:0}
+@media(max-width:800px){ .citations{columns:1} }
+.citations li{break-inside:avoid;margin:6px 0}
+
+/* Footer */
+.footer{padding:24px 0;background:#111;color:#f1f1f1}
+.footer a{color:#ffd6de}
+</style>
+</head>
+<body>
+
+<!-- ===== Top Dock ===== -->
+<div class="top">
+  <div class="row">
+    <div class="brand">
+      <img src="https://sydneyimplantstudio.com.au/wp-content/uploads/2019/09/logo-fav-1.png" alt="Sydney Implant Studio" />
+      <strong>Sydney Implant Studio</strong>
+    </div>
+    <div>
+      <a class="btn ghost" href="tel:+61291863885">Call: +61 2 9186 3885</a>
+      <a class="btn primary" href="https://sydneyimplantstudio.com.au/contact/?utm_source=cloud&utm_medium=topbar&utm_campaign=contact">Contact us</a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Hero ===== -->
+<section class="hero">
+  <div class="container" style="text-align:center">
+    <span class="kicker">Dental Implants • All-on-4®</span>
+    <h1>Implant-first dentistry for confident, lasting smiles</h1>
+    <p>Bondi Junction clinic using 3D planning, guided surgery and streamlined lab workflows.</p>
+    <div>
+      <a class="btn primary" href="https://sydneyimplantstudio.com.au/contact/?utm_source=cloud&utm_medium=hero&utm_campaign=book">Book consultation</a>
+      <a class="btn ghost" href="https://sydneyimplantstudio.com.au/?utm_source=cloud&utm_medium=hero&utm_campaign=visit">Visit website</a>
+    </div>
+    <div class="statbar">
+      <div class="stat">Single & Multiple Implants</div>
+      <div class="stat">All-on-4® Full-Arch</div>
+      <div class="stat">Same-Day Options</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Services (Horizontal) ===== -->
+<section class="services">
+  <div class="container">
+    <h2>Services</h2>
+    <p style="color:var(--muted);margin:0 0 12px">Clear options, fewer visits, predictable outcomes.</p>
+    <div class="scroller" aria-label="Service cards">
+      <article class="card" role="group">
+        <div class="icon">🦷</div>
+        <h3>Dental Implants</h3>
+        <p>Replace single or multiple missing teeth with implant-supported crowns and bridges.</p>
+        <p style="margin-top:10px">
+          <a class="btn ghost" href="https://sydneyimplantstudio.com.au/dental-implants/?utm_source=cloud&utm_medium=services&utm_campaign=implants">Learn more</a>
+          <a class="btn primary" href="https://sydneyimplantstudio.com.au/contact/?utm_source=cloud&utm_medium=services&utm_campaign=implants_contact">Contact us</a>
+        </p>
+      </article>
+
+      <article class="card" role="group">
+        <div class="icon">🧩</div>
+        <h3>All-on-4® Full-Arch</h3>
+        <p>Fixed full-arch teeth on as few as four implants — often with immediate function protocols.</p>
+        <p style="margin-top:10px">
+          <a class="btn ghost" href="https://sydneyimplantstudio.com.au/all-on-4/?utm_source=cloud&utm_medium=services&utm_campaign=allon4">Learn more</a>
+          <a class="btn primary" href="https://sydneyimplantstudio.com.au/contact/?utm_source=cloud&utm_medium=services&utm_campaign=allon4_contact">Contact us</a>
+        </p>
+      </article>
+
+      <article class="card" aria-hidden="true">
+        <h3>More care options</h3>
+        <p>Ask us about grafting, temporaries and comfort choices.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Consultation (rewritten) ===== -->
+<section class="consult">
+  <div class="container">
+    <div class="grid">
+      <div class="panel">
+        <h2>What Happens During The Implant Consultation?</h2>
+        <p class="sub">We book a focused 30-minute session with <strong>Dr Theo Spyrakis</strong> so you leave with a clear plan.</p>
+        <ul class="check">
+          <li><strong>Goals first.</strong> You outline what you’d like to change and what matters most; your health and expectations shape the options.</li>
+          <li><strong>Clinical review.</strong> Teeth, gums, bite and jawbone are assessed. A low-dose X-ray or 3D scan may be taken to confirm suitability.</li>
+          <li><strong>Risk check.</strong> Medical history and medications are reviewed to tailor the approach and minimise risks.</li>
+          <li><strong>Roadmap & quote.</strong> A staged plan with timelines, materials and fees — plus alternatives where appropriate.</li>
+          <li><strong>Q&A.</strong> Procedure steps, comfort options, maintenance and next actions covered so you can decide with confidence.</li>
+        </ul>
+        <p style="margin-top:12px">
+          <a class="btn primary" href="https://sydneyimplantstudio.com.au/contact/?utm_source=cloud&utm_medium=consult&utm_campaign=contact">Contact us</a>
+        </p>
+      </div>
+
+      <div class="panel">
+        <h3 style="margin:0 0 8px;color:var(--brand)">Clinic Details</h3>
+        <p><strong>Address:</strong> Suite 409/3 Waverley St, Bondi Junction NSW 2022, Australia</p>
+        <p><strong>Phone:</strong> <a href="tel:+61291863885">+61 2 9186 3885</a></p>
+        <p><strong>Website:</strong> <a href="https://sydneyimplantstudio.com.au/">sydneyimplantstudio.com.au</a></p>
+        <p style="margin-top:10px">
+          <a class="btn primary" href="https://sydneyimplantstudio.com.au/contact/?utm_source=cloud&utm_medium=consult_side&utm_campaign=contact">Contact us</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Compact Hours Strip ===== -->
+<section class="hours">
+  <div class="container rail">
+    <span class="pill">Mon 09:00–17:00</span>
+    <span class="pill">Tue 09:00–17:00</span>
+    <span class="pill">Wed 08:00–17:30</span>
+    <span class="pill">Thu 09:00–17:00</span>
+    <span class="pill">Fri 09:00–17:00</span>
+    <span class="pill alt">Sat Closed</span>
+    <span class="pill alt">Sun Closed</span>
+    <a class="btn primary" style="margin-left:auto" href="https://sydneyimplantstudio.com.au/contact/?utm_source=cloud&utm_medium=hours&utm_campaign=contact">Contact us</a>
+  </div>
+</section>
+
+<!-- ===== Full-bleed Map ===== -->
+<section class="mapstripe">
+  <div class="mapwrap">
+    <!-- WORKING My Maps embed -->
+    <iframe src="https://www.google.com/maps/d/embed?mid=1fsJqPrI204k2EY3taPs9pPeSuAhAf9w"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Sydney Implant Studio — My Maps"></iframe>
+  </div>
+</section>
+
+<!-- ===== Social & Citations (2-column) ===== -->
+<section class="lists">
+  <div class="container grid2">
+    <div class="box">
+      <h3>Social Profiles</h3>
+      <ul class="links">
+        <li><a href="https://www.facebook.com/sydneyimplantstudio" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/sydneyimplantstudio/?hl=en" rel="noopener">Instagram</a></li>
+        <li><a href="https://share.google/6F39p4bEPorBl3zmf" rel="noopener">Google share</a></li>
+      </ul>
+      <p style="margin-top:10px"><a class="btn primary" href="https://sydneyimplantstudio.com.au/contact/?utm_source=cloud&utm_medium=social&utm_campaign=contact">Contact us</a></p>
+    </div>
+
+    <div class="box">
+      <h3>Our Listings (Citations)</h3>
+      <ul class="citations">
+        <li><a href="https://www.brownbook.net/business/54076927/sydney-implant-studiofalse/" rel="noopener nofollow">BrownBook</a></li>
+        <li><a href="https://au.enrollbusiness.com/BusinessProfile/7414960/Sydney-Implant-Studio-Bondi-Junction-NSW-2022/Home" rel="noopener nofollow">EnrollBusiness</a></li>
+        <li><a href="https://www.cybo.com/AU-biz/sydney-implant-studio_10" rel="noopener nofollow">Cybo</a></li>
+        <li><a href="https://www.smea.org.au/australia/bondi-junction/dentists/sydney-implant-studio" rel="noopener nofollow">SMEA</a></li>
+        <li><a href="https://www.freelistingaustralia.com/listings/sydney-implant-studio" rel="noopener nofollow">FreeListingAustralia</a></li>
+        <li><a href="https://www.provenexpert.com/sydney-implant-studio2/" rel="noopener nofollow">ProvenExpert</a></li>
+        <li><a href="https://www.businesslistings.net.au/Dental_implants_periodontist/Bondi_Junction/Sydney_Implant_Studio/1163072.aspx" rel="noopener nofollow">BusinessListings</a></li>
+        <li><a href="https://www.bunity.com/sydney-implant-studio" rel="noopener nofollow">Bunity</a></li>
+        <li><a href="https://about.me/sydneyimplantstudio1" rel="noopener nofollow">about.me</a></li>
+        <li><a href="https://www.mediics.co/australia/bondi-junction/dentists/sydney-implant-studio" rel="noopener nofollow">Mediics</a></li>
+        <li><a href="https://www.alternativehealthdirectory.online/australia/bondi-junction/sydney-implant-studioAnd" rel="noopener nofollow">Alternative Health Directory</a></li>
+      </ul>
+      <p style="margin-top:10px"><a class="btn primary" href="https://sydneyimplantstudio.com.au/contact/?utm_source=cloud&utm_medium=citations&utm_campaign=contact">Contact us</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+  <div class="container" style="display:grid;gap:6px">
+    <strong>Sydney Implant Studio</strong>
+    <span>Suite 409/3 Waverley St, Bondi Junction NSW 2022, Australia</span>
+    <a href="tel:+61291863885">+61 2 9186 3885</a>
+  </div>
+</footer>
+
+<!-- JSON-LD Schema (Dentist) -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Dentist",
+  "name":"Sydney Implant Studio",
+  "url":"https://sydneyimplantstudio.com.au/",
+  "telephone":"+61 2 9186 3885",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"Suite 409/3 Waverley St",
+    "addressLocality":"Bondi Junction",
+    "addressRegion":"NSW",
+    "postalCode":"2022",
+    "addressCountry":"AU"
+  },
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Monday","opens":"09:00","closes":"17:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Tuesday","opens":"09:00","closes":"17:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Wednesday","opens":"08:00","closes":"17:30"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Thursday","opens":"09:00","closes":"17:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Friday","opens":"09:00","closes":"17:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Saturday","opens":"00:00","closes":"00:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"https://schema.org/Sunday","opens":"00:00","closes":"00:00"}
+  ],
+  "sameAs":[
+    "https://www.facebook.com/sydneyimplantstudio",
+    "https://www.instagram.com/sydneyimplantstudio/?hl=en",
+    "https://share.google/6F39p4bEPorBl3zmf",
+    "https://www.brownbook.net/business/54076927/sydney-implant-studiofalse/",
+    "https://au.enrollbusiness.com/BusinessProfile/7414960/Sydney-Implant-Studio-Bondi-Junction-NSW-2022/Home",
+    "https://www.cybo.com/AU-biz/sydney-implant-studio_10",
+    "https://www.smea.org.au/australia/bondi-junction/dentists/sydney-implant-studio",
+    "https://www.freelistingaustralia.com/listings/sydney-implant-studio",
+    "https://www.provenexpert.com/sydney-implant-studio2/",
+    "https://www.businesslistings.net.au/Dental_implants_periodontist/Bondi_Junction/Sydney_Implant_Studio/1163072.aspx",
+    "https://www.bunity.com/sydney-implant-studio",
+    "https://about.me/sydneyimplantstudio1",
+    "https://www.mediics.co/australia/bondi-junction/dentists/sydney-implant-studio",
+    "https://www.alternativehealthdirectory.online/australia/bondi-junction/sydney-implant-studioAnd"
+  ],
+  "areaServed":"Sydney"
+}
+</script>
+
+</body>
+</html>
